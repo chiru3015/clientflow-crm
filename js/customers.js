@@ -184,7 +184,7 @@
       '<div id="customer-pagination" class="table-actions" style="margin-top:14px;"></div></div>' +
 
       '<div id="customer-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="customer-modal-title">' +
-        '<div class="modal-card"><div class="modal-header"><h3 id="customer-modal-title">Add Customer</h3><button class="btn btn-ghost btn-sm" data-close-modal="customer-modal" aria-label="Close">✕</button></div>' +
+        '<div class="modal-card"><div class="modal-header"><h3 id="customer-modal-title">Add Customer</h3><button class="btn btn-ghost btn-sm" id="close-customer-modal-btn" aria-label="Close">✕</button></div>' +
         '<div class="form-grid">' +
           formField('name', 'Full Name', 'text', true) +
           formField('email', 'Email Address', 'email', true) +
@@ -251,6 +251,8 @@
     if (addBtn) addBtn.addEventListener('click', function () { openCustomerModal(null); });
     const saveBtn = container.querySelector('#save-customer-btn');
     if (saveBtn) saveBtn.addEventListener('click', saveCustomer);
+    const closeBtn = container.querySelector('#close-customer-modal-btn');
+    if (closeBtn) closeBtn.addEventListener('click', closeCustomerModal);
 
     container.addEventListener('click', function (event) {
       const target = event.target.closest('[data-view-customer], [data-edit-customer], [data-delete-customer], [data-customer-page], [data-close-modal], [data-sort]');

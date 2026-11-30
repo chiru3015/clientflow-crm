@@ -178,7 +178,7 @@
       '<div class="card" style="margin-top:18px;"><div class="card-header"><h3 class="card-title">Lead Pipeline Board</h3></div><div class="kanban" id="lead-kanban"></div></div>' +
 
       '<div id="lead-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title">' +
-        '<div class="modal-card"><div class="modal-header"><h3 id="lead-modal-title">Add Lead</h3><button class="btn btn-ghost btn-sm" data-close-modal="lead-modal">✕</button></div>' +
+        '<div class="modal-card"><div class="modal-header"><h3 id="lead-modal-title">Add Lead</h3><button class="btn btn-ghost btn-sm" id="close-lead-modal-btn">✕</button></div>' +
         '<div class="form-grid">' +
           '<div class="form-group"><label for="lead-name">Lead Name *</label><input id="lead-name" type="text"><div class="field-error" id="error-lead-name"></div></div>' +
           '<div class="form-group"><label for="lead-company">Company</label><input id="lead-company" type="text"><div class="field-error" id="error-lead-company"></div></div>' +
@@ -220,6 +220,8 @@
     if (addBtn) addBtn.addEventListener('click', function () { openLeadModal(null); });
     const saveBtn = container.querySelector('#save-lead-btn');
     if (saveBtn) saveBtn.addEventListener('click', saveLead);
+    const closeBtn = container.querySelector('#close-lead-modal-btn');
+    if (closeBtn) closeBtn.addEventListener('click', closeLeadModal);
 
     container.addEventListener('change', function (event) {
       if (event.target.matches('.lead-status-select')) {
