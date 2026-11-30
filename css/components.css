@@ -1,0 +1,28 @@
+/* Reusable component styles. */
+.table-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.pill { padding: 4px 10px; border-radius: 999px; background: var(--surface-alt); border: 1px solid var(--border); font-size: 0.82rem; }
+.kanban { display: grid; grid-template-columns: repeat(7, minmax(150px, 1fr)); gap: 12px; overflow-x: auto; padding-bottom: 8px; }
+.kanban-column { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 10px; min-height: 180px; }
+.kanban-column h4 { margin: 0 0 8px; font-size: 0.85rem; }
+.kanban-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px; margin-bottom: 8px; box-shadow: var(--shadow-sm); }
+.kanban-card strong { display: block; margin-bottom: 4px; }
+.kanban-card small { color: var(--text-muted); }
+.report-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.report-block { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+.report-block h4 { margin: 0 0 6px; }
+.user-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; background: var(--surface); }
+.avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: white; font-weight: 700; background: linear-gradient(135deg, var(--primary), #06B6D4); }
+.setting-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.setting-row:last-child { border-bottom: 0; }
+.toggle { position: relative; width: 46px; height: 26px; }
+.toggle input { opacity: 0; width: 0; height: 0; }
+.toggle span { position: absolute; inset: 0; border-radius: 999px; background: var(--border); transition: background 0.2s ease; cursor: pointer; }
+.toggle span::before { content: ''; position: absolute; width: 20px; height: 20px; left: 3px; top: 3px; border-radius: 50%; background: white; transition: transform 0.2s ease; }
+.toggle input:checked + span { background: var(--primary); }
+.toggle input:checked + span::before { transform: translateX(20px); }
+@media print {
+  .sidebar, .topbar, .no-print { display: none !important; }
+  .app-shell { display: block; }
+  .content { padding: 0; }
+  .card { box-shadow: none; border: 1px solid #ddd; }
+}

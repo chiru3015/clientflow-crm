@@ -1,0 +1,42 @@
+/* Responsive rules for ClientFlow CRM. */
+@media (max-width: 1180px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .detail-grid { grid-template-columns: 1fr; }
+  .kanban { grid-template-columns: repeat(7, minmax(140px, 1fr)); }
+}
+
+@media (max-width: 860px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 50;
+    transform: translateX(-100%);
+    transition: transform 0.22s ease;
+    width: min(86vw, var(--sidebar-width));
+  }
+  .sidebar.open { transform: translateX(0); }
+  .menu-btn { display: grid; }
+  .topbar { padding: 0 16px; }
+  .search-box { min-width: 0; flex: 1; }
+  .grid-3, .grid-2, .form-grid { grid-template-columns: 1fr; }
+  .report-summary { grid-template-columns: 1fr; }
+  .content { padding: 16px; }
+  table { min-width: 640px; }
+}
+
+@media (max-width: 520px) {
+  .grid-4 { grid-template-columns: 1fr; }
+  .topbar-right .search-box { display: none; }
+  .card { padding: 16px; }
+  .modal-card { padding: 18px; }
+  .btn { width: 100%; }
+  .modal-actions .btn { width: auto; }
+  .table-wrap { font-size: 0.9rem; }
+}
+
+@media (max-width: 360px) {
+  .page-title { font-size: 1rem; }
+  .kpi .value { font-size: 1.5rem; }
+}
