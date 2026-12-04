@@ -69,7 +69,6 @@
     const now = new Date();
     const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
     document.getElementById('interaction-date').value = local;
-    document.getElementById('interaction-id').value = '';
     document.getElementById('interaction-subject').value = '';
     document.getElementById('interaction-description').value = '';
     document.getElementById('interaction-outcome').value = '';
