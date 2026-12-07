@@ -1,10 +1,13 @@
 # Testing Report
 
 ## Test Environment
-- Browser: Chrome (headless and interactive)
+- Browsers: Chrome and Microsoft Edge
 - Local URL: http://localhost:8080
-- Device widths tested: 375px and 1440px via screenshots; CSS reviewed for 320px–1440px.
+- Production URL: https://clientflow-crm-navy.vercel.app
+- Device widths tested: 375px, 390px, and 1440px; CSS reviewed for 320px-1440px.
 - Storage: Browser LocalStorage
+- Production verification: HTTP 200, login works, no console errors, and no failed network requests during the final smoke test.
+- Video recording: Playwright with system Microsoft Edge against the production URL.
 
 ## Test Results Summary
 Total tests: 34  
@@ -49,6 +52,8 @@ Failed: 0
 | 34 | Persistence | Data remains after refresh | Passed | Pass | LocalStorage verified |
 
 ## Notes
-- All tests were executed against the local development build.
+- Functional test cases were executed against the local development build.
+- The deployed production build was separately verified for HTTP availability, login, dashboard rendering, console errors, and failed network requests.
 - No critical console errors were found.
 - Screenshots were captured from the running application.
+- The demo video was recorded from the production deployment and validated with FFmpeg and OCR checks; see `VIDEO_PRODUCTION_REPORT.md`.

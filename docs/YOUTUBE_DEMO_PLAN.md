@@ -1,59 +1,57 @@
 # YouTube Demonstration Plan
 
-## Video Title
-ClientFlow CRM — Customer Management System | WD-CRM-001 | DAS-CRM-001
+## Status
 
-## Duration
-3 to 5 minutes
+The final video has been rendered. YouTube upload is intentionally pending because it must be reviewed and published manually by the project owner.
 
-## Script Outline
+## Final video
 
-1. Introduction (30 seconds)
-   - State project title, task ID, student code, and purpose.
-   - Explain that ClientFlow CRM is a frontend-only CRM using HTML, CSS, JavaScript, and LocalStorage.
+- File: `video-demo/output/ClientFlow_CRM_Demo_Final.mp4`
+- Duration: 3:01.23
+- Resolution: 1920 × 1080
+- Frame rate: 30 FPS
+- Codecs: H.264 video / AAC audio
+- Captions: burned in
+- Narration: Indian English TTS (`en-IN-NeerjaNeural`)
+- Music: original generated ambient bed
 
-2. Dashboard Walkthrough (45 seconds)
-   - Show KPI cards and charts.
-   - Explain that statistics come from live application data.
+## YouTube title
 
-3. Customer Management (60 seconds)
-   - Show customer list, search, filters, sorting, and pagination.
-   - Add a customer and show validation.
-   - Open customer detail view.
-   - Show interaction history.
+ClientFlow CRM – Customer Management System | Data Alcott Systems Internship | WD-CRM-001
 
-4. Activity Logging (30 seconds)
-   - Log an interaction.
-   - Show the customer timeline and activity page.
+## Chapter timeline
 
-5. Lead Management (45 seconds)
-   - Show lead pipeline and status changes.
-   - Convert a lead into a customer.
-   - Show updated customer record.
+1. 0:00 — Opening title
+2. 0:07 — Login and dashboard overview
+3. 0:25 — Dashboard KPIs and charts
+4. 0:47 — Customer management
+5. 1:01 — Adding a customer
+6. 1:09 — Activities and lead pipeline
+7. 1:39 — Reports and settings
+8. 2:07 — Responsive mobile view
+9. 2:22 — Technology and conclusion
+10. 3:01 — End
 
-6. Reports (30 seconds)
-   - Generate a report.
-   - Apply filters.
-   - Export CSV/PDF/Excel or print.
+## Upload checklist
 
-7. User Management and Settings (30 seconds)
-   - Show roles and access differences.
-   - Toggle dark mode and reset demo data.
+- [ ] Confirm the GitHub repository is public: https://github.com/chiru3015/clientflow-crm
+- [ ] Confirm the live site loads: https://clientflow-crm-navy.vercel.app
+- [ ] Upload `video-demo/output/ClientFlow_CRM_Demo_Final.mp4`.
+- [ ] Use the title, description, and tags from `video-demo/YOUTUBE_METADATA.md`.
+- [ ] Upload `video-demo/output/ClientFlow_CRM_Thumbnail.jpg`.
+- [ ] Set visibility to Public.
+- [ ] Publish, then copy the YouTube URL into:
+  - `README.md`
+  - `docs/PROJECT_REPORT.md`
+  - `docs/BLOG_SUBMISSION.md`
+- [ ] Submit the project at https://www.freeinternships.in/blog/ only after owner review and permission.
 
-8. Responsive Demonstration (20 seconds)
-   - Show mobile dashboard layout.
+## Rules followed
 
-9. Technology and Repository Walkthrough (30 seconds)
-   - Show source files, README, and how to run locally.
-
-10. Closing (15 seconds)
-    - Summarize the project.
-    - Show GitHub URL, live website URL, and official task submission link.
-
-## Recording Checklist
-- Use 1440px desktop and 375px mobile views.
-- Remove personal data and development clutter.
-- Speak clearly and keep the video between 3 and 5 minutes.
-- Upload as Public or Unlisted.
-- Include the official task submission link in the description:
-  https://www.freeinternships.in/blog/
+- No OBS or heavy editor was used.
+- No fabricated footage or results were used.
+- The video shows the actual deployed application.
+- No real password is disclosed in the narration; authentication is a demo simulation.
+- The video is 3:01, within the required 3–5 minute range.
+- Music is original and generated locally, avoiding third-party licensing issues.
+- The video was not uploaded automatically to YouTube.
