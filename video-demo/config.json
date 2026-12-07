@@ -1,0 +1,134 @@
+{
+  "project": {
+    "name": "ClientFlow CRM",
+    "task_id": "WD-CRM-001",
+    "student_code": "DAS-CRM-001",
+    "company": "Data Alcott Systems",
+    "live_url": "https://clientflow-crm-navy.vercel.app",
+    "github_url": "https://github.com/chiru3015/clientflow-crm"
+  },
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "voice": "en-IN-NeerjaNeural",
+    "music": "assets/music/ClientFlow_CRM_Background_Music.mp3"
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "type": "image",
+      "path": "assets/titles/opening.png",
+      "duration": 7.0,
+      "motion": "zoom-in"
+    },
+    {
+      "id": "login",
+      "type": "video",
+      "dir": "recordings/raw_final/01_login",
+      "pick": "only",
+      "trim": 9.0,
+      "duration": 18.0
+    },
+    {
+      "id": "dashboard",
+      "type": "video",
+      "dir": "recordings/raw_final/02_dashboard",
+      "pick": "only",
+      "trim": 9.0,
+      "duration": 22.0
+    },
+    {
+      "id": "customers",
+      "type": "video",
+      "dir": "recordings/raw_final/03_customers",
+      "pick": "only",
+      "trim": 12.0,
+      "duration": 14.0
+    },
+    {
+      "id": "add_customer",
+      "type": "video",
+      "dir": "recordings/raw_final/03b_add_customer",
+      "pick": "only",
+      "trim": 9.0,
+      "duration": 8.0
+    },
+    {
+      "id": "activities_leads",
+      "type": "video",
+      "dir": "recordings/raw_final/04_activities_leads",
+      "pick": "only",
+      "trim": 5.5,
+      "duration": 30.0,
+      "stretch_to": 30.0
+    },
+    {
+      "id": "reports_settings",
+      "type": "video",
+      "dir": "recordings/raw_final/05_reports_settings",
+      "pick": "largest",
+      "trim": 5.0,
+      "duration": 28.0,
+      "stretch_to": 28.0
+    },
+    {
+      "id": "mobile",
+      "type": "mobile",
+      "dir": "recordings/raw_final/06_mobile",
+      "pick": "only",
+      "trim": 5.0,
+      "duration": 15.0,
+      "background": "assets/titles/mobile_background.png"
+    },
+    {
+      "id": "conclusion",
+      "type": "video",
+      "dir": "recordings/raw_final/07_conclusion",
+      "pick": "only",
+      "trim": 5.5,
+      "duration": 18.3
+    },
+    {
+      "id": "closing",
+      "type": "image",
+      "path": "assets/titles/closing.png",
+      "duration": 21.0,
+      "motion": "zoom-in"
+    }
+  ],
+  "narration": [
+    {
+      "file": "assets/narration/01_opening.mp3",
+      "start": 0.0
+    },
+    {
+      "file": "assets/narration/02_dashboard.mp3",
+      "start": 25.3
+    },
+    {
+      "file": "assets/narration/03_customers.mp3",
+      "start": 47.3
+    },
+    {
+      "file": "assets/narration/04_activities_leads.mp3",
+      "start": 69.3
+    },
+    {
+      "file": "assets/narration/05_reports_settings.mp3",
+      "start": 101.2
+    },
+    {
+      "file": "assets/narration/06_responsive.mp3",
+      "start": 130.5
+    },
+    {
+      "file": "assets/narration/07_conclusion.mp3",
+      "start": 143.5
+    }
+  ]
+}

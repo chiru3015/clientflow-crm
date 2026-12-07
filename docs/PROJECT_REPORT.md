@@ -87,7 +87,7 @@ The project was developed in phases:
 ClientFlow CRM is a complete frontend-only CRM application with professional design, real data-driven features, persistence, reporting, and responsive behavior. It satisfies the required modules and bonus features for WD-CRM-001.
 
 ## Links
-- GitHub URL: `ADD_GITHUB_URL_HERE`
+- GitHub URL: https://github.com/chiru3015/clientflow-crm
 - Live Website URL: https://clientflow-crm-navy.vercel.app
-- YouTube Demo URL: `ADD_YOUTUBE_URL_HERE`
+- YouTube Demo URL: Pending manual upload. Rendered video: `video-demo/output/ClientFlow_CRM_Demo_Final.mp4`
 - Official Task Submission Link: https://www.freeinternships.in/blog/

@@ -16,9 +16,9 @@ The application uses HTML5, CSS3, and Vanilla JavaScript. It does not require a 
 
 Key features include customer CRUD, search, filters, sorting, pagination, customer detail views, activity timelines, lead conversion, reports, CSV/Excel/PDF export, dark mode, responsive layouts, and role-based navigation.
 
-- GitHub Repository: ADD_GITHUB_URL_HERE
+- GitHub Repository: https://github.com/chiru3015/clientflow-crm
 - Live Website: https://clientflow-crm-navy.vercel.app
-- YouTube Demo: ADD_YOUTUBE_URL_HERE
+- YouTube Demo: Pending manual upload. The final video is rendered locally at `video-demo/output/ClientFlow_CRM_Demo_Final.mp4` and upload metadata is ready in `video-demo/YOUTUBE_METADATA.md`.
 
 Official task submission link: https://www.freeinternships.in/blog/
 

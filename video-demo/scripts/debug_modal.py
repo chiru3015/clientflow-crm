@@ -1,0 +1,23 @@
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    b = p.chromium.launch(channel="msedge", headless=True)
+    c = b.new_context()
+    pg = c.new_page()
+    pg.on("console", lambda msg: print("CONSOLE", msg.type, msg.text))
+    pg.on("pageerror", lambda exc: print("PAGEERROR", exc))
+    pg.goto("https://clientflow-crm-navy.vercel.app", wait_until="networkidle")
+    pg.wait_for_timeout(800)
+    pg.fill("#login-email", "admin@clientflow.com")
+    pg.fill("#login-password", "Admin@123")
+    pg.click("#login-form button[type=submit]")
+    pg.wait_for_timeout(2500)
+    pg.evaluate("location.hash='#/activities'")
+    pg.wait_for_timeout(1500)
+    print("before", pg.evaluate("document.getElementById('interaction-modal').className"))
+    pg.evaluate("document.getElementById('add-interaction-btn').click()")
+    pg.wait_for_timeout(800)
+    print("after", pg.evaluate("document.getElementById('interaction-modal').className"))
+    print("subject", pg.evaluate("getComputedStyle(document.getElementById('interaction-subject')).display"))
+    c.close()
+    b.close()

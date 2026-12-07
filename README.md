@@ -236,13 +236,23 @@ Live website: https://clientflow-crm-navy.vercel.app
 
 ## 11. GitHub Repository
 
-Repository: `ADD_GITHUB_URL_HERE`
+Repository: https://github.com/chiru3015/clientflow-crm
 
 ---
 
 ## 12. YouTube Demo
 
-YouTube demo: `ADD_YOUTUBE_URL_HERE`
+YouTube upload is pending a manual upload by the project owner.
+
+The final rendered demonstration video is available locally at:
+
+- `video-demo/output/ClientFlow_CRM_Demo_Final.mp4`
+- `video-demo/output/ClientFlow_CRM_Demo_Silent.mp4`
+- `video-demo/output/ClientFlow_CRM_Narration.mp3`
+- `video-demo/output/ClientFlow_CRM_Background_Music.mp3`
+- `video-demo/output/ClientFlow_CRM_Thumbnail.jpg`
+
+Upload title, description, tags, and thumbnail guidance are documented in `video-demo/YOUTUBE_METADATA.md`. The repository owner must upload the video manually and then replace this notice with the public YouTube URL.
 
 ---
 

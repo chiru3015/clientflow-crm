@@ -1,0 +1,48 @@
+[Script Info]
+Title: ClientFlow CRM Demo Captions
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Section,Segoe UI,27,&H00C7D2FE,&H000000FF,&H00111827,&H80000000,-1,0,0,0,100,100,2,0,1,1,0,9,64,64,30,1
+Style: Caption,Segoe UI,33,&H00FFFFFF,&H000000FF,&H00111827,&H80000000,0,0,0,0,100,100,0,0,1,2,0,2,120,120,68,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:25.30,0:00:46.80,Section,,0,0,0,,{\fad(500,500)}01 | DASHBOARD OVERVIEW
+Dialogue: 0,0:00:47.30,0:01:08.80,Section,,0,0,0,,{\fad(500,500)}02 | CUSTOMER MANAGEMENT
+Dialogue: 0,0:01:09.30,0:01:38.80,Section,,0,0,0,,{\fad(500,500)}03 | ACTIVITIES & LEADS
+Dialogue: 0,0:01:39.30,0:02:06.80,Section,,0,0,0,,{\fad(500,500)}04 | REPORTS & SETTINGS
+Dialogue: 0,0:02:07.30,0:02:21.80,Section,,0,0,0,,{\fad(500,500)}05 | RESPONSIVE DESIGN
+Dialogue: 0,0:02:22.30,0:03:00.80,Section,,0,0,0,,{\fad(500,500)}06 | TECHNOLOGY & CONCLUSION
+Dialogue: 0,0:00:08.00,0:00:12.50,Caption,,0,0,0,,{\fad(350,350)}Live application walkthrough
+Dialogue: 0,0:00:13.00,0:00:17.50,Caption,,0,0,0,,{\fad(350,350)}Demo login | Admin role
+Dialogue: 0,0:00:18.00,0:00:24.50,Caption,,0,0,0,,{\fad(350,350)}Dashboard overview
+Dialogue: 0,0:00:25.60,0:00:31.40,Caption,,0,0,0,,{\fad(350,350)}Business KPIs at a glance
+Dialogue: 0,0:00:32.00,0:00:38.40,Caption,,0,0,0,,{\fad(350,350)}Customer growth and lead conversion charts
+Dialogue: 0,0:00:39.00,0:00:46.40,Caption,,0,0,0,,{\fad(350,350)}Recent activities and pending follow-ups
+Dialogue: 0,0:00:47.60,0:00:53.40,Caption,,0,0,0,,{\fad(350,350)}Customer management | search, filter and sort
+Dialogue: 0,0:00:54.00,0:00:59.40,Caption,,0,0,0,,{\fad(350,350)}Dedicated customer profiles
+Dialogue: 0,0:01:00.00,0:01:04.40,Caption,,0,0,0,,{\fad(350,350)}Add new customer records
+Dialogue: 0,0:01:05.00,0:01:08.50,Caption,,0,0,0,,{\fad(350,350)}Contact details, notes and interaction history
+Dialogue: 0,0:01:09.60,0:01:16.00,Caption,,0,0,0,,{\fad(350,350)}Activity log | calls, emails and meetings
+Dialogue: 0,0:01:16.50,0:01:22.50,Caption,,0,0,0,,{\fad(350,350)}Chronological interaction timeline
+Dialogue: 0,0:01:23.00,0:01:29.00,Caption,,0,0,0,,{\fad(350,350)}Lead pipeline from new to qualified
+Dialogue: 0,0:01:29.50,0:01:35.00,Caption,,0,0,0,,{\fad(350,350)}Lead status updates and conversion
+Dialogue: 0,0:01:35.50,0:01:38.50,Caption,,0,0,0,,{\fad(350,350)}Converted leads become customer records
+Dialogue: 0,0:01:39.60,0:01:45.00,Caption,,0,0,0,,{\fad(350,350)}Reports and business analytics
+Dialogue: 0,0:01:45.50,0:01:51.50,Caption,,0,0,0,,{\fad(350,350)}Lead conversion report
+Dialogue: 0,0:01:52.00,0:01:58.00,Caption,,0,0,0,,{\fad(350,350)}Export to CSV, Excel or PDF
+Dialogue: 0,0:01:58.50,0:02:04.00,Caption,,0,0,0,,{\fad(350,350)}Settings and data management
+Dialogue: 0,0:02:04.50,0:02:06.80,Caption,,0,0,0,,{\fad(350,350)}Dark mode preference
+Dialogue: 0,0:02:07.60,0:02:13.00,Caption,,0,0,0,,{\fad(350,350)}Responsive mobile layout
+Dialogue: 0,0:02:13.50,0:02:21.50,Caption,,0,0,0,,{\fad(350,350)}Mobile dashboard, navigation and customer list
+Dialogue: 0,0:02:22.60,0:02:28.50,Caption,,0,0,0,,{\fad(350,350)}HTML5 | CSS3 | JavaScript
+Dialogue: 0,0:02:29.00,0:02:34.50,Caption,,0,0,0,,{\fad(350,350)}LocalStorage persistence | Chart.js analytics
+Dialogue: 0,0:02:35.00,0:02:40.00,Caption,,0,0,0,,{\fad(350,350)}GitHub repository and live deployment
+Dialogue: 0,0:02:41.00,0:02:48.00,Caption,,0,0,0,,{\fad(350,350)}Thank you for watching
+Dialogue: 0,0:02:48.50,0:03:00.40,Caption,,0,0,0,,{\fad(350,350)}ClientFlow CRM | Data Alcott Systems | WD-CRM-001

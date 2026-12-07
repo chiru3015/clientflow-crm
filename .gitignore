@@ -18,3 +18,11 @@ Thumbs.db
 *.tmp
 bootstrap.html
 .vercel
+
+# Video production intermediates (keep final deliverables in video-demo/output)
+video-demo/recordings/
+video-demo/work/
+video-demo/assets/music/*.wav
+video-demo/assets/music/ambient_generated.mp3
+video-demo/assets/screenshots/frame_*.png
+video-demo/recordings/state.json
